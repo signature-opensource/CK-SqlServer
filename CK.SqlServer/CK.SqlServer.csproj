@@ -3,8 +3,8 @@
     <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.Abstractions" Version="33.0.0-0.uc.5" />
-    <PackageReference Include="CK.ActivityMonitor.SimpleSender" Version="28.0.0-0.uc.1" />
+    <PackageReference Include="CK.Abstractions" Version="33.0.0-0.uc-linux.0.ci.17" />
+    <PackageReference Include="CK.ActivityMonitor.SimpleSender" Version="28.0.0-0.uc-linux.0.ci.8" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
     <!--
       Microsoft.Data.SqlClient 7.x has no net10.0 build: on net10.0 it falls back to its net9.0 one, which brings
